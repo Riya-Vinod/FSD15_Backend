@@ -1,0 +1,249 @@
+.dashboard {
+    min-height: calc(100vh - 80px);
+    padding: 3rem 0;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 3rem;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    background: var(--warning);
+    padding: 2rem;
+    border: 3px solid black;
+    border-radius: 12px;
+    box-shadow: 6px 6px 0px 0px black;
+}
+
+.dashboard-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    color: black;
+}
+
+.dashboard-header p {
+    font-weight: 500;
+    color: black;
+}
+
+/* Stats Grid styles are already in index.css */
+
+/* Form Card */
+.form-card {
+    margin-bottom: 3rem;
+    animation: slideIn 0.3s ease;
+    background: white;
+}
+
+/* Complaints Section */
+.complaints-section {
+    margin-top: 3rem;
+}
+
+.complaints-section h2 {
+    margin-bottom: 1.5rem;
+    font-size: 2rem;
+    border-left: 10px solid var(--primary);
+    padding-left: 1rem;
+}
+
+.complaint-card {
+    transition: all 0.2s;
+    background: white;
+}
+
+.complaint-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.complaint-header h3 {
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+    flex: 1;
+}
+
+.complaint-meta {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+    align-items: center;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.category-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.25rem 0.5rem;
+    background: #e2e8f0;
+    border: 2px solid black;
+    font-size: 0.8rem;
+    font-weight: 800;
+    color: black;
+    border-radius: 4px;
+    text-transform: uppercase;
+}
+
+.complaint-description {
+    color: #334155;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    background: #f8fafc;
+    border: 2px dashed #94a3b8;
+    border-radius: 8px;
+}
+
+/* Support Dashboard Specific */
+.complaint-card-support {
+    margin-bottom: 1.5rem;
+}
+
+.complaint-user {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #475569;
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+    font-weight: 600;
+}
+
+.user-icon {
+    font-size: 1.2rem;
+}
+
+.complaint-actions {
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 2px solid black;
+}
+
+.status-buttons {
+    display: flex;
+    gap: 0.75rem;
+    margin-top: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.status-buttons .btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.8rem;
+}
+
+/* Filter Section */
+.filter-section {
+    margin-bottom: 2rem;
+}
+
+.filter-buttons {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    padding: 0.75rem 1.5rem;
+    background: white;
+    border: 2px solid black;
+    border-radius: 6px;
+    color: black;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 3px 3px 0px 0px black;
+    transition: all 0.2s;
+}
+
+.filter-btn:hover {
+    transform: translate(-1px, -1px);
+    box-shadow: 4px 4px 0px 0px black;
+    background: #f1f5f9;
+}
+
+.filter-btn.active {
+    background: var(--primary);
+    color: white;
+    transform: translate(1px, 1px);
+    box-shadow: 1px 1px 0px 0px black;
+}
+
+/* Empty State */
+.empty-state {
+    text-align: center;
+    padding: 4rem;
+    background: #f0f9ff;
+    border-radius: 12px;
+    border: 2px dashed var(--primary);
+}
+
+.empty-icon {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    opacity: 1;
+}
+
+.empty-state h3 {
+    margin-bottom: 0.5rem;
+    font-size: 1.5rem;
+}
+
+/* Rating Input */
+.rating-input {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+}
+
+.star-btn {
+    background: white;
+    border: 2px solid black;
+    border-radius: 5px;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: all 0.2s;
+    box-shadow: 3px 3px 0px 0px black;
+}
+
+.star-btn:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 5px 5px 0px 0px black;
+    background: var(--warning);
+}
+
+.star-btn.active {
+    background: var(--warning);
+    transform: translate(1px, 1px);
+    box-shadow: 1px 1px 0px 0px black;
+}
+
+/* Complaints List */
+.complaints-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .dashboard-header {
+        padding: 1.5rem;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .complaint-header {
+        flex-direction: column;
+    }
+}
